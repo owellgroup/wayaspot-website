@@ -10,7 +10,7 @@ export const Route = createFileRoute("/")({
         content:
           "WayaSpot is launching across Africa in 2026. Something big is coming.",
       },
-      { property: "og:title", content: "WayaSpot — Something Big Is Coming" },
+      { property: "og:title", content: "WayaSpot - Africa" },
       {
         property: "og:description",
         content: "WayaSpot is launching across Africa in 2026.",

@@ -4,7 +4,7 @@ import africaSvgRaw from "@/assets/africa.svg?raw";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "WayaSpot — Something Big Is Coming" },
+      { title: "WayaSpot - Africa" },
       {
         name: "description",
         content:

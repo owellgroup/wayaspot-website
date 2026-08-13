@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import africaSvgRaw from "@/assets/africa.svg?raw";
+import { Countdown } from "@/components/countdown";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -8,12 +9,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "WayaSpot is launching across Africa in 2026. Something big is coming.",
+          "WayaSpot is launching across Africa in 2027. Something big is coming.",
       },
       { property: "og:title", content: "WayaSpot - Africa" },
       {
         property: "og:description",
-        content: "WayaSpot is launching across Africa in 2026.",
+        content: "WayaSpot is launching across Africa in 2027.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -70,7 +71,9 @@ function Index() {
 
           <h1 className="waya-title">Something Big Is Coming</h1>
 
-          <p className="waya-subtitle">Coming 2026</p>
+          <p className="waya-subtitle">Coming Soon 2027</p>
+
+          <Countdown />
 
           <div className="waya-story">
             <h2 className="waya-story-title">Expanding Across Africa</h2>

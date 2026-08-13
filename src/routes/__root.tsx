@@ -77,13 +77,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "WayaSpot is launching across Africa in 2026. Something big is coming.",
+          "WayaSpot is launching across Africa in 2027. Something big is coming.",
       },
       { name: "author", content: "WayaSpot" },
       { property: "og:title", content: "WayaSpot — Something Big Is Coming" },
       {
         property: "og:description",
-        content: "WayaSpot is launching across Africa in 2026.",
+        content: "WayaSpot is launching across Africa in 2027.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -102,7 +102,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600;700&display=swap",
       },
     ],
   }),

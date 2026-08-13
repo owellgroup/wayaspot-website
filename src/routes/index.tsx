@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import africaSvgRaw from "@/assets/africa.svg?raw";
+import logoUrl from "@/assets/logo.png?url";
 import { Countdown } from "@/components/countdown";
 
 export const Route = createFileRoute("/")({
@@ -64,7 +65,7 @@ function Index() {
         <section className="waya-copy">
           <div className="waya-brand">
             <div className="waya-logo-frame">
-              <img src="/logo.png" alt="WayaSpot" className="waya-logo" />
+              <img src={logoUrl} alt="WayaSpot" className="waya-logo" />
             </div>
             <p className="waya-tagline">Africa&apos;s Next Digital Ecosystem</p>
           </div>

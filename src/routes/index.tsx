@@ -76,28 +76,11 @@ function Index() {
 
           <Countdown />
 
-          <a
-            className="waya-cta"
-            href="https://calendly.com/joel-wayaspot/30min"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span className="waya-cta-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <rect x="3" y="5" width="18" height="16" rx="2" />
-                <path d="M16 3v4M8 3v4M3 11h18" />
-              </svg>
-            </span>
-            <span className="waya-cta-copy">
-              <span className="waya-cta-title">Find out what we are building</span>
-              <span className="waya-cta-sub">Support our project · Click to book a presentation</span>
-            </span>
-            <span className="waya-cta-arrow" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M7 17L17 7M8 7h9v9" />
-              </svg>
-            </span>
-          </a>
+          <p className="waya-contact">
+            Contact us at{" "}
+            <a href="mailto:info@wayaspot.com">info@wayaspot.com</a> to find out
+            what we are building
+          </p>
 
           <div className="waya-story">
             <h2 className="waya-story-title">Expanding Across Africa</h2>

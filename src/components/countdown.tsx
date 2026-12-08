@@ -2,8 +2,8 @@
 
 import { Fragment, useEffect, useRef } from "react";
 
-/** WayaSpot public launch — 1 January 2027, 00:00 Africa/Johannesburg (UTC+2). */
-const LAUNCH_AT = Date.parse("2027-01-01T00:00:00+02:00");
+/** WayaSpot public launch — 30 March 2027, 00:00 Africa/Johannesburg (UTC+2). */
+const LAUNCH_AT = Date.parse("2027-03-30T00:00:00+02:00");
 
 const UNITS = [
   { key: "days", label: "Days", digits: 3 },
@@ -63,14 +63,14 @@ export function Countdown() {
   return (
     <div className="waya-countdown">
       <p ref={statusRef} className="waya-countdown-status">
-        Countdown to WayaSpot launch on 1 January 2027
+        Countdown to WayaSpot launch on 30 March 2027
       </p>
 
       <div
         ref={boardRef}
         className="waya-countdown-board"
         role="timer"
-        aria-label="Live countdown to 1 January 2027"
+        aria-label="Live countdown to 30 March 2027"
       >
         {UNITS.map((unit, index) => (
           <Fragment key={unit.key}>

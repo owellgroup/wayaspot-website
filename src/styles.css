@@ -466,109 +466,29 @@
   }
 }
 
-/* ---------- Booking CTA ---------- */
+/* ---------- Contact ---------- */
 
-.waya-cta {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.85rem;
-  max-width: 100%;
-  margin-top: 0.15rem;
-  padding: 0.72rem 0.85rem 0.72rem 0.72rem;
-  border-radius: 1.15rem;
-  text-decoration: none;
-  color: #046857;
-  background: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow:
-    0 14px 32px rgba(0, 40, 30, 0.16),
-    0 0 0 1px rgba(255, 255, 255, 0.35),
-    0 0 28px rgba(255, 255, 255, 0.2);
-  transition:
-    transform 0.22s ease,
-    box-shadow 0.22s ease,
-    background 0.22s ease;
-}
-
-.waya-cta:hover,
-.waya-cta:focus-visible {
-  transform: translateY(-2px);
-  background: #f7fffc;
-  box-shadow:
-    0 18px 40px rgba(0, 40, 30, 0.22),
-    0 0 0 1px rgba(255, 255, 255, 0.7),
-    0 0 36px rgba(255, 255, 255, 0.35);
-  outline: none;
-}
-
-.waya-cta:focus-visible {
-  box-shadow:
-    0 18px 40px rgba(0, 40, 30, 0.22),
-    0 0 0 3px rgba(255, 255, 255, 0.95);
-}
-
-.waya-cta-icon,
-.waya-cta-arrow {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-
-.waya-cta-icon {
-  width: 2.55rem;
-  height: 2.55rem;
-  border-radius: 0.8rem;
-  color: #ffffff;
-  background: linear-gradient(160deg, #08d4a2 0%, #046857 100%);
-  box-shadow: 0 8px 16px rgba(4, 104, 87, 0.28);
-}
-
-.waya-cta-icon svg,
-.waya-cta-arrow svg {
-  width: 1.15rem;
-  height: 1.15rem;
-}
-
-.waya-cta-copy {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.12rem;
-  min-width: 0;
-}
-
-.waya-cta-title {
-  font-size: clamp(0.92rem, 2.4vw, 1.08rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-  color: #044c40;
-}
-
-.waya-cta-sub {
-  font-size: clamp(0.68rem, 1.9vw, 0.78rem);
+.waya-contact {
+  margin: 0.15rem 0 0;
+  max-width: 34rem;
+  font-size: clamp(0.92rem, 2.6vw, 1.08rem);
   font-weight: 600;
-  letter-spacing: 0.01em;
-  line-height: 1.3;
-  color: rgba(4, 104, 87, 0.78);
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
+  text-wrap: balance;
 }
 
-.waya-cta-arrow {
-  width: 2rem;
-  height: 2rem;
-  margin-left: 0.15rem;
-  border-radius: 999px;
-  color: #046857;
-  background: rgba(4, 104, 87, 0.1);
-  transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease;
-}
-
-.waya-cta:hover .waya-cta-arrow,
-.waya-cta:focus-visible .waya-cta-arrow {
-  transform: translate(2px, -2px);
+.waya-contact a {
   color: #ffffff;
-  background: #046857;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.waya-contact a:hover,
+.waya-contact a:focus-visible {
+  color: #d8fff4;
+  outline: none;
 }
 
 .waya-story {
@@ -847,20 +767,8 @@
     letter-spacing: 0.08em;
   }
 
-  .waya-cta {
-    width: 100%;
-    gap: 0.65rem;
-    padding: 0.62rem 0.65rem 0.62rem 0.58rem;
-  }
-
-  .waya-cta-icon {
-    width: 2.2rem;
-    height: 2.2rem;
-  }
-
-  .waya-cta-arrow {
-    width: 1.75rem;
-    height: 1.75rem;
+  .waya-contact {
+    font-size: 0.92rem;
   }
 
   .waya-spot-label {
@@ -1060,24 +968,9 @@
     letter-spacing: 0.1em;
   }
 
-  .waya-cta {
-    padding: 0.4rem 0.5rem 0.4rem 0.42rem;
-    gap: 0.5rem;
-    border-radius: 0.85rem;
-  }
-
-  .waya-cta-icon {
-    width: 1.9rem;
-    height: 1.9rem;
-    border-radius: 0.6rem;
-  }
-
-  .waya-cta-title {
-    font-size: 0.82rem;
-  }
-
-  .waya-cta-sub {
-    font-size: 0.62rem;
+  .waya-contact {
+    font-size: 0.78rem;
+    line-height: 1.35;
   }
 
   .waya-story {
@@ -1171,17 +1064,7 @@
     opacity: 1;
   }
 
-  .waya-spot,
-  .waya-cta,
-  .waya-cta:hover,
-  .waya-cta:focus-visible,
-  .waya-cta-arrow,
-  .waya-cta:hover .waya-cta-arrow {
+  .waya-spot {
     transform: none;
-  }
-
-  .waya-cta,
-  .waya-cta-arrow {
-    transition: none;
   }
 }
